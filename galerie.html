@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | UPAMBO SERVICE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">UPAMBO SERVICE</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html#accueil">Accueil</a></li>
+            <li><a href="index.html#expertises">Nos Métiers</a></li>
+            <li><a href="galerie.html" class="active">Galerie</a></li>
+            <li><a href="index.html#temoignages">Avis</a></li>
+            <li><a href="#" class="nav-btn" onclick="toggleContact()">Demander un Devis</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <section class="gallery-page" style="padding-top: 120px;">
+        <h2>Toutes nos Réalisations</h2>
+        <p>Un aperçu de notre expertise en décoration d'intérieur et staff.</p>
+        
+        <div class="gallery-carousel-container">
+            <button class="gallery-nav-btn prev-btn" aria-label="Précédent">&#10094;</button>
+            <div class="gallery-grid" style="margin-top: 40px;">
+            <!-- Ajoutez ici autant de photos que vous le souhaitez -->
+            <!-- REMPLACEZ CES IMAGES DE SUBSTITUTION PAR VOS PROPRES PHOTOS DE HAUTE QUALITÉ -->
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="im1.jpeg" alt="Projet 1" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Création d'un faux-plafond en staff avec des motifs circulaires et un éclairage LED intégré pour une ambiance chaleureuse et moderne.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="im2.jpeg" alt="Projet 2" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Plafond épuré avec spots encastrés et corniches discrètes, apportant une luminosité optimale à l'espace.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="im3.jpeg" alt="Projet 3" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Aménagement d'un salon avec un faux-plafond à plusieurs niveaux et un éclairage indirect pour une atmosphère sophistiquée.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="im4.jpeg" alt="Projet 4" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Design contemporain avec des lignes épurées et des finitions en staff pour un intérieur élégant et fonctionnel.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="im6.jpeg" alt="Projet 5" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Mise en valeur d'un mur avec des niches décoratives et des corniches en staff, parfait pour un coin TV ou une bibliothèque.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="imag12.jpeg" alt="Projet 6" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Plafond design avec un grand lustre central et un éclairage indirect créant une ambiance douce et accueillante.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="img10.jpeg" alt="Projet 7" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Plafond extérieur avec des motifs en staff et des spots intégrés, offrant un design unique pour votre véranda ou balcon.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="image16.jpeg" alt="Projet 8" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Grand espace de vie avec un faux-plafond discret et des corniches, complété par un éclairage doux pour une ambiance luxueuse.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="imag15.jpeg" alt="Projet 9" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Plafond suspendu avec des lignes épurées et des spots intégrés, idéal pour un design moderne et minimaliste.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="image13.jpeg" alt="Projet 10" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Faux-plafond avec des motifs géométriques et un éclairage LED, créant un point focal unique dans la pièce.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="image16.jpeg" alt="Projet 11" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Détail d'une finition en staff impeccable, montrant la qualité et la précision de notre travail.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="image-wrapper">
+                    <img src="ima17.jpeg" alt="Projet 12" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                </div>
+                <div class="gallery-description">
+                    Intégration harmonieuse d'un faux-plafond avec des lignes lumineuses et un mobilier contemporain pour un espace de vie moderne.
+                </div>
+            </div>
+            </div>
+            <button class="gallery-nav-btn next-btn" aria-label="Suivant">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Deuxième Catégorie d'Images (Moulures & Staff Traditionnel) -->
+    <section class="gallery-page" style="padding-top: 40px;">
+        <h2>Moulures & Staff Traditionnel</h2>
+        <p>Découvrez nos créations classiques, colonnes, rosaces et ornements sur-mesure.</p>
+        
+        <div class="gallery-carousel-container auto-scroll">
+            <button class="gallery-nav-btn prev-btn" aria-label="Précédent">&#10094;</button>
+            <div class="gallery-grid" style="margin-top: 40px;">
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="image18.jpeg" alt="Ornement 1" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Création et pose de rosaces traditionnelles au centre de vos plafonds pour un style classique et chic.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="img5.jpeg" alt="Ornement 2" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Installation de moulures d'angle et corniches sculptées sur-mesure pour habiller vos intérieurs.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="img7.jpeg" alt="Ornement 3" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Description de l'image 3 : Détails de moulures classiques pour un intérieur raffiné.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="img8.jpeg" alt="Ornement 4" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Description de l'image 4 : Colonnes et chapiteaux en staff pour une entrée majestueuse.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="img9.jpeg" alt="Ornement 5" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Description de l'image 5 : Frises décoratives et motifs floraux en staff.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="img10.jpeg" alt="Ornement 6" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Description de l'image 6 : Plafond à caissons avec des ornements en staff.
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-wrapper">
+                        <img src="imge.jpeg" alt="Ornement 7" onclick="openLightbox(this)" style="cursor: zoom-in;">
+                    </div>
+                    <div class="gallery-description">
+                        Description de l'image 7 : Restauration de staff ancien avec un souci du détail.
+                    </div>
+                </div>
+            </div>
+            <button class="gallery-nav-btn next-btn" aria-label="Suivant">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Section Vidéo de Présentation -->
+    <section class="video-section">
+        <h2>Découvrez notre travail en action</h2>
+        <p>Plongez au cœur de nos réalisations et voyez comment nous transformons les espaces.</p>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video src="video.mp4" controls loop muted></video>
+                </div>
+                <div class="video-description">
+                    <strong>Conception en cours :</strong> Réalisation de faux-plafonds modernes avec spots intégrés.
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video src="video1.mp4" controls loop muted></video>
+                </div>
+                <div class="video-description">
+                    <strong>Processus de création :</strong> Pose et finitions minutieuses du staff décoratif.
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video src="video2.mp4" controls loop muted></video>
+                </div>
+                <div class="video-description">
+                    <strong>Rendu final :</strong> Éclairage LED indirect créant une ambiance moderne et élégante.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact Permanente en bas -->
+    <section class="bottom-contact-section">
+        <h2>Une de ces réalisations vous plaît ?</h2>
+        <p>Contactez-nous pour obtenir la même chose chez vous.</p>
+        <div class="contact-row">
+            <a href="https://wa.me/243976368778" target="_blank" class="contact-button whatsapp" title="WhatsApp">
+                <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+            </a>
+            <a href="https://www.instagram.com/saidiingenieur/" target="_blank" class="contact-button instagram" title="Instagram">
+                <img src="https://img.icons8.com/fluency/48/000000/instagram-new.png" alt="Instagram">
+            </a>
+            <a href="tel:+243976368778" class="contact-button phone" title="Appeler">
+                <img src="https://img.icons8.com/fluency/48/000000/phone.png" alt="Appeler">
+            </a>
+            <a href="mailto:saidimusiwa90@gmail.com" class="contact-button email" title="Email">
+                <img src="https://img.icons8.com/fluency/48/000000/email.png" alt="Email">
+            </a>
+        </div>
+    </section>
+
+    <!-- Fenêtre Modale de Contact -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="toggleContact()">&times;</span>
+            <h2>Contactez-nous directement</h2>
+            <p>Choisissez votre méthode préférée :</p>
+            <div class="contact-options">
+                <a href="https://wa.me/243976368778" target="_blank" class="contact-button whatsapp" title="WhatsApp">
+                    <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+                </a>
+                <a href="https://www.instagram.com/saidiingenieur/" target="_blank" class="contact-button instagram" title="Instagram">
+                    <img src="https://img.icons8.com/fluency/48/000000/instagram-new.png" alt="Instagram">
+                </a>
+                <a href="tel:+243976368778" class="contact-button phone" title="Appeler">
+                    <img src="https://img.icons8.com/fluency/48/000000/phone.png" alt="Appeler">
+                </a>
+                <a href="mailto:saidimusiwa90@gmail.com" class="contact-button email" title="Email">
+                    <img src="https://img.icons8.com/fluency/48/000000/email.png" alt="Email">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2023 UPAMBO SERVICE - Votre maison, notre expertise</p>
+    </footer>
+
+    <!-- Structure du Zoom (Lightbox) -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-img" src="" alt="Zoom">
+    </div>
+
+    <!-- Boutons flottants -->
+    <a href="https://wa.me/243976368778" target="_blank" class="floating-btn whatsapp" title="WhatsApp">
+        <span class="tooltip-text">Besoin d'aide ?</span>
+        <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+    </a>
+    <a href="tel:+243976368778" class="floating-btn phone" title="Appelez-nous">
+        <img src="https://img.icons8.com/fluency/48/000000/phone.png" alt="Appeler">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
